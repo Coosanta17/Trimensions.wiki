@@ -1,3 +1,3 @@
 Welcome to the Trimensions wiki!
 
-Hereth is thus thy wiki idk shake spear
+### Hither is thy real wiki: [https://github.com/Coosanta17/Trimensions/wiki](https://github.com/Coosanta17/Trimensions/wiki)    
